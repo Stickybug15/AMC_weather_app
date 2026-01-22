@@ -6,7 +6,7 @@ import '../models/weather.dart';
 
 class WeatherService {
   //Static Constant
-  static const String apiKey = '9ffeef7c8dd5217ca09ea62aa597bba7';
+  static const String apiKey = 'your-api-keys';
   static const String baseUrl = 'https:api.openweathermap.org/data/2.5/weather';
 
 
